@@ -1,0 +1,14 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "X-Men Legends",
+  "system": "PS2",
+  "type": "decomp",
+  "status": "active",
+  "project": "xml1_ps2_remix",
+  "toolchain": "splat",
+  "original": {
+    "region": "USA",
+    "serial": "SLUS-20656"
+  },
+  "notes": "Matching progress is 1.78% bytes · 3,965/24,685 functions as of December 7, 2026. Splat is the planned export layout."
+}
